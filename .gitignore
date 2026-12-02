@@ -1,0 +1,53 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Vector database
+vectorstore/
+
+# Company documents
+data/
+
+# Logs
+logs/
+*.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db

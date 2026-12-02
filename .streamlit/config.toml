@@ -1,0 +1,28 @@
+# .streamlit/config.toml
+
+[theme]
+base = "light"
+primaryColor = "#7047EB"
+backgroundColor = "#FAF9FD"
+secondaryBackgroundColor = "#F0EAFF"
+textColor = "#211B36"
+font = "sans-serif"
+baseRadius = "0.85rem"
+buttonRadius = "0.75rem"
+
+[theme.sidebar]
+primaryColor = "#A98AFF"
+backgroundColor = "#261A49"
+secondaryBackgroundColor = "#3B2A60"
+textColor = "#F4EEFF"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+address = "127.0.0.1"
+port = 8502
+
+[browser]
+gatherUsageStats = false
